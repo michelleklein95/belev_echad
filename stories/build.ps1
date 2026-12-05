@@ -57,7 +57,7 @@ function Topbar([string]$prefix, [string]$backHref, [string]$backText) {
       <a class="logo" href="${prefix}stories.html">
         <img src="${prefix}assets/logo.png" alt="בלב אחד – belev echad, לכל הסיפורים" width="194" height="76">
       </a>
-      <a class="back-link" href="$backHref">$backArrow $backText</a>
+$(if ($backHref) { "      <a class=`"back-link`" href=`"$backHref`">$backArrow $backText</a>" })
     </div>
   </header>
 "@
@@ -108,7 +108,7 @@ $stories = @($data.stories)
 $cards = ($stories | ForEach-Object { Card $_ "stories/$($_.slug).html" '' 'h2' }) -join "`n"
 $galleryDesc = 'חברי עמותת בלב אחד משתפים בדרך שעברו, במה שעוזר להם להמשיך, ובמסר שלהם למי שנמצא בתחילת הדרך.'
 $gallery = (Head 'סיפורים שנותנים כוח | בלב אחד' $galleryDesc "$base/stories" "$base/assets/stories/$($stories[0].photo.file)" '') +
-  (Topbar '' 'index.html' 'לדף היריד') + @"
+  (Topbar '' '' '') + @"
 
   <main id="main" tabindex="-1">
     <div class="container page-head stories-head">
