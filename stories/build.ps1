@@ -54,8 +54,8 @@ function Topbar([string]$prefix, [string]$backHref, [string]$backText) {
 
   <header class="topbar">
     <div class="container">
-      <a class="logo" href="${prefix}index.html">
-        <img src="${prefix}assets/logo.png" alt="בלב אחד – belev echad, לדף היריד" width="194" height="76">
+      <a class="logo" href="${prefix}stories.html">
+        <img src="${prefix}assets/logo.png" alt="בלב אחד – belev echad, לכל הסיפורים" width="194" height="76">
       </a>
       <a class="back-link" href="$backHref">$backArrow $backText</a>
     </div>
