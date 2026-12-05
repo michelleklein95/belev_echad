@@ -726,7 +726,6 @@ input:focus, select:focus, textarea:focus {
 .story-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 30px; }
 .share-status { min-height: 1.6em; margin: 10px 0 0; text-align: center; font-weight: 700; color: var(--wa-text); font-size: 1rem; }
 .more-stories { padding-top: 32px; }
-.closing-cta { margin-top: 18px !important; }
 @media (max-width: 860px) {
   .story-hero { grid-template-columns: 1fr; gap: 22px; padding-top: 24px; text-align: center; }
   .story-photo { max-width: 420px; width: 100%; margin: 0 auto; }
@@ -743,3 +742,5 @@ input:focus, select:focus, textarea:focus {
   .more-stories .story-cards > li { flex-basis: calc((100% - 60px) / 4); }
   .more-stories .story-card-name { font-size: 1.3rem; }
 }
+.closing-wave { padding-top: 0; }
+.closing-wave .wave { margin-top: 0; }
