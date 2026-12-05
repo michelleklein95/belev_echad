@@ -693,10 +693,6 @@ input:focus, select:focus, textarea:focus {
   display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover;
   border: 5px solid var(--yellow); border-radius: 26px; box-shadow: var(--shadow); background: var(--sky);
 }
-.story-intro .eyebrow {
-  display: inline-block; padding: 6px 16px; border-radius: 999px;
-  background: var(--yellow); font-weight: 700; font-size: 0.95rem;
-}
 .story-intro h1 { margin: 14px 0 6px; font-size: clamp(2.4rem, 7vw, 4.2rem); font-weight: 900; line-height: 1.05; letter-spacing: -0.5px; }
 .story-bio { margin: 0; color: var(--muted); font-size: clamp(1.05rem, 2.2vw, 1.25rem); }
 .story-stat {
@@ -744,3 +740,17 @@ input:focus, select:focus, textarea:focus {
 }
 .closing-wave { padding-top: 0; }
 .closing-wave .wave { margin-top: 0; }
+
+/* Stories: the small label above the name is text, not a pill (pills look like buttons) */
+.story-intro .eyebrow,
+.stories-head .eyebrow {
+  display: block; padding: 0; border-radius: 0; background: none;
+  color: var(--navy); font-weight: 800; font-size: 1.05rem; letter-spacing: 0.2px;
+}
+.story-intro .eyebrow::after,
+.stories-head .eyebrow::after {
+  content: ""; display: block; width: 64px; height: 5px; margin-top: 8px;
+  border-radius: 999px; background: var(--yellow);
+}
+.stories-head .eyebrow::after { margin-inline: auto; }
+@media (max-width: 860px) { .story-intro .eyebrow::after { margin-inline: auto; } }
