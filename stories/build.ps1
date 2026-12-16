@@ -163,7 +163,7 @@ foreach ($s in $stories) {
         <div class="story-intro">
           <span class="eyebrow">סיפור שנותן כוח</span>
           <h1>$(HtmlEnc $s.name)</h1>
-          <p class="story-bio">$(HtmlEnc $s.bio)</p>
+          <p class="story-bio">$((HtmlEnc $s.bio).Replace("`n", "<br>"))</p>
 $(if ($s.stat) { "          <p class=`"story-stat`"><span class=`"stat-value`" dir=`"auto`">$(HtmlEnc $s.stat.value)</span> <span class=`"stat-label`">$(HtmlEnc $s.stat.label)</span></p>" })
         </div>
       </div>
