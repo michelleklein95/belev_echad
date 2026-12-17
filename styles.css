@@ -585,7 +585,7 @@ input:focus, select:focus, textarea:focus {
   mask-image: linear-gradient(to left, transparent, #000 5%, #000 95%, transparent);
   padding: 6px 0;
 }
-.marquee-inner { display: flex; width: max-content; animation: marquee 60s linear infinite; }
+.marquee-inner { display: flex; width: max-content; animation: marquee 66s linear infinite; }
 @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(50%); } }
 .marquee-list { display: flex; gap: 14px; margin: 0; padding: 0 0 0 14px; list-style: none; }
 .marquee-list a {
